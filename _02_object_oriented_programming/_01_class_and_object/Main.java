@@ -6,15 +6,6 @@
  *   b. Methods    - what an object can do
 */
 
-/**
- * What is an object?
- * - An object is an instance of a class.
- * - Ex: Car car1 = new Car();
- *   - Car is the class (blueprint)
- *   - car1 is the reference variable used to access the object.
- *   - new Car() creates a new Car object in memory.
- *   - Car car1 = new Car() creates a Car object and stores its reference in car1.
-*/
 
 /**
  * What is an Object?
