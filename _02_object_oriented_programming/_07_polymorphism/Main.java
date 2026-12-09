@@ -120,10 +120,6 @@
  *    - Less dependent on specific classes
  */
 
-/**
-
-*/
-
 
 /* Parent class: it has the common method that children can change. */
 class Animal {
